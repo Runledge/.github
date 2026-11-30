@@ -1,6 +1,6 @@
 # Runledge
 
-**Runledge is the approval gate for AI agents.** Rules check every action before it runs; risky actions are Held for human approval, and every decision is recorded in a signed ledger.
+**Runledge is the approval gate for AI agents.** Rules check every action before it runs; risky actions are Held for a human decision, and every decision is recorded in a signed ledger.
 
 Stripe is infrastructure for payments. Runledge is risk infrastructure for agent actions.
 
